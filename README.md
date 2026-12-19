@@ -55,4 +55,7 @@ Sou de Recife-PE e apaixonada por tecnologia, dados e inovação. Tenho interess
 
 <br><br>
 
-![Animação da cobrinha comendo as contribuições](https://raw.githubusercontent.com/uiara/uiara/output/github-contribution-grid-snake.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/uiara/uiara/output/github-contribution-grid-snake-dark.svg">
+  <img alt="Animação da cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/uiara/uiara/output/github-contribution-grid-snake.svg">
+</picture>
